@@ -58,6 +58,7 @@ def test_dgx_cuda_arch():
         ("riken-genoa compiler=gcc", "stream"),
         ("riken-rikyu compiler=nvhpc", "babelstream+cuda"),
         ("riken-gh200 compiler=gcc", "stream"),
+        ("riken-fugaku compiler=fj", "scale_letkf"),
     ],
 )
 def test_fn_experiment_config_generation(system_spec, experiment_spec, tmp_path):
