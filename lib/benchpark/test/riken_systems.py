@@ -52,6 +52,8 @@ def test_dgx_cuda_arch():
 @pytest.mark.parametrize(
     "system_spec,experiment_spec",
     [
+        ("riken-fugaku compiler=fj", "ffb"),
+        ("riken-gh200 compiler=nvhpc", "ffb backend=gpu"),
         ("riken-fugaku compiler=fj", "stream"),
         ("riken-gh200 compiler=nvhpc", "gromacs+cuda"),
         ("riken-dgx compiler=cuda", "babelstream+cuda"),
